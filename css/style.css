@@ -125,6 +125,22 @@ h3{font-size:1.1rem}
 .service h3{margin-bottom:.5rem}
 .service p{color:var(--muted);font-size:.95rem}
 
+/* sawit */
+.sawit{background:radial-gradient(900px 500px at 90% 0%,#3f6b2a 0%,transparent 60%),linear-gradient(160deg,#16301c,#1f4a2a 60%,#2b5a2e);color:#d8ead2;position:relative;overflow:hidden}
+.sawit::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(60deg,rgba(255,255,255,.03) 0 2px,transparent 2px 26px);pointer-events:none}
+.sawit .container{position:relative}
+.sawit h2{color:#fff;margin-bottom:.8rem}
+.sawit-head{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:end;margin-bottom:2.6rem}
+.sawit-head p:not(.eyebrow){color:#c3dbbb;max-width:40rem}
+.sawit .eyebrow.light{color:#b8e07a}
+.sawit-cta{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+.sawit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.sawit-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:1.6rem;transition:transform .25s,background .25s}
+.sawit-card:hover{transform:translateY(-4px);background:rgba(255,255,255,.11)}
+.sawit-card span{font-family:var(--serif);font-size:2rem;font-weight:800;color:#b8e07a;opacity:.6;line-height:1}
+.sawit-card h3{color:#fff;margin:.6rem 0 .4rem}
+.sawit-card p{font-size:.92rem;color:#c3dbbb}
+
 /* pricing */
 .pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem}
 .plan{background:var(--paper);border-radius:var(--r);padding:1.6rem;display:flex;flex-direction:column;border:1.5px solid var(--line);position:relative}
@@ -289,6 +305,9 @@ legend{font-size:.86rem;font-weight:600;color:var(--ink);margin-bottom:.5rem}
   .hero-grid,.diag,.about-grid,.booking-grid{grid-template-columns:1fr}
   .hero-art{height:340px}
   .services{grid-template-columns:1fr 1fr}
+  .sawit-head{grid-template-columns:1fr}
+  .sawit-cta{justify-content:flex-start}
+  .sawit-grid{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
   .diag-result{position:static}
   .footer-grid{grid-template-columns:1fr 1fr}
@@ -296,7 +315,7 @@ legend{font-size:.86rem;font-weight:600;color:var(--ink);margin-bottom:.5rem}
 @media (max-width:620px){
   .hide-sm{display:none}
   .section{padding:4rem 0}
-  .services,.steps,.grid2{grid-template-columns:1fr}
+  .services,.steps,.grid2,.sawit-grid{grid-template-columns:1fr}
   .status-form{grid-template-columns:1fr}
   .plan.pop{transform:none}
   .search{min-width:0;width:100%}
