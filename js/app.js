@@ -46,6 +46,7 @@
     tank: '<rect x="14" y="12" width="36" height="40" rx="10"/><path d="M14 26h36M14 40h36"/>',
     pump: '<circle cx="26" cy="36" r="14"/><path d="M40 36h16M26 22V10h18"/><circle cx="26" cy="36" r="4"/>',
     box: '<path d="M8 20l24-12 24 12v26L32 58 8 46z"/><path d="M8 20l24 12 24-12M32 32v26"/>',
+    palm: '<path d="M32 58V28"/><path d="M32 28C26 18 16 16 8 20c8 0 16 2 24 8z"/><path d="M32 28c6-10 16-12 24-8-8 0-16 2-24 8z"/><path d="M32 28c-2-10-8-18-16-20 6 4 12 12 16 20z"/><path d="M32 28c2-10 8-18 16-20-6 4-12 12-16 20z"/>',
     meter: '<rect x="20" y="6" width="24" height="44" rx="6"/><rect x="25" y="12" width="14" height="10" rx="2"/><path d="M32 50v10"/>'
   };
   const icon = k => `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${ICONS[k] || ICONS.drop}</svg>`;
@@ -125,7 +126,7 @@
     const prodIds = [...new Set(picked.flatMap(g => g.produk))];
     const prods = prodIds.map(id => state.produk.find(p => p.id === id)).filter(Boolean);
     // pilih paket paling "dalam" yang disarankan
-    const order = ['L01', 'L02', 'L03', 'L04', 'L05'];
+    const order = ['L01', 'L02', 'L06', 'L03', 'L07', 'L04', 'L05'];
     const paketId = picked.map(g => g.paket).sort((a, b) => order.indexOf(b) - order.indexOf(a))[0];
     const paket = state.layanan.find(l => l.id === paketId) || state.layanan[0];
 

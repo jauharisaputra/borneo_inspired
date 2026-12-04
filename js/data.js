@@ -20,7 +20,11 @@ window.BI_FALLBACK = {
     { id: 'L04', nama: 'Uji Lab Kualitas Air', harga: 450000, satuan: 'per sampel', durasi: '5–10 hari kerja', metode: 'Kunjungan', populer: false,
       fitur: ['Pengambilan & pengiriman sampel', 'Uji parameter fisika-kimia di lab mitra', 'Penjelasan hasil uji', 'Rekomendasi pengolahan'] },
     { id: 'L05', nama: 'Konsultan Proyek', harga: 1500000, satuan: 'mulai per proyek', durasi: 'Sesuai proyek', metode: 'Kunjungan', populer: false,
-      fitur: ['Depot air minum, sekolah, perumahan, desa', 'Perencanaan IPA / sanitasi komunal', 'Gambar kerja & RAB', 'Pendampingan sampai serah terima'] }
+      fitur: ['Depot air minum, sekolah, perumahan, desa', 'Perencanaan IPA / sanitasi komunal', 'Gambar kerja & RAB', 'Pendampingan sampai serah terima'] },
+    { id: 'L06', nama: 'Konsultasi Kebun Sawit Online', harga: 250000, satuan: 'per sesi', durasi: '90 menit', metode: 'Online', populer: false,
+      fitur: ['Video call dengan pemilik/manajer kebun', 'Analisis peta, foto & data curah hujan', 'Rekomendasi tata air & kualitas air semprot', 'Laporan tertulis (PDF)'] },
+    { id: 'L07', nama: 'Survei Tata Air Kebun Sawit', harga: 1250000, satuan: 'mulai per kunjungan', durasi: '1 hari', metode: 'Kunjungan', populer: false,
+      fitur: ['Survei kanal, pintu air & muka air tanah', 'Uji pH & kualitas air di lokasi', 'Desain tata air & RAB', 'Untuk kebun mandiri, plasma & perusahaan', 'Transport luar kota menyesuaikan'] }
   ],
   produk: [
     { id: 'P01', nama: 'Filter Air Gambut 2 Tabung', kategori: 'Filter & Penjernih', deskripsi: 'Menjernihkan air coklat/gambut dan menetralkan pH asam. Tabung FRP + media karbon aktif & penetral.', harga: 4500000, satuan: 'paket', ikon: 'leaf', unggulan: true },
@@ -38,7 +42,10 @@ window.BI_FALLBACK = {
     { id: 'P13', nama: 'Media Karbon Aktif 25 kg', kategori: 'Media & Suku Cadang', deskripsi: 'Menghilangkan bau, warna & rasa. Untuk isi ulang tabung filter.', harga: 450000, satuan: 'karung', ikon: 'box', unggulan: false },
     { id: 'P14', nama: 'Media Manganese Greensand 25 kg', kategori: 'Media & Suku Cadang', deskripsi: 'Media penghilang zat besi (Fe) & mangan (Mn).', harga: 1100000, satuan: 'karung', ikon: 'box', unggulan: false },
     { id: 'P15', nama: 'Pasir Silika 25 kg', kategori: 'Media & Suku Cadang', deskripsi: 'Media penyaring kotoran & lumpur.', harga: 75000, satuan: 'karung', ikon: 'box', unggulan: false },
-    { id: 'P16', nama: 'Alat Uji TDS & pH Digital', kategori: 'Media & Suku Cadang', deskripsi: 'Cek sendiri kualitas air sebelum & sesudah filter.', harga: 185000, satuan: 'set', ikon: 'meter', unggulan: false }
+    { id: 'P16', nama: 'Alat Uji TDS & pH Digital', kategori: 'Media & Suku Cadang', deskripsi: 'Cek sendiri kualitas air sebelum & sesudah filter.', harga: 185000, satuan: 'set', ikon: 'meter', unggulan: false },
+    { id: 'P17', nama: 'Paket Penyiraman Bibitan Sawit', kategori: 'Perkebunan Sawit', deskripsi: 'Pompa, pipa utama & sprinkler/irigasi tetes untuk pembibitan sawit (main nursery).', harga: 6500000, satuan: 'mulai dari', ikon: 'palm', unggulan: true },
+    { id: 'P18', nama: 'Pintu Air Kanal Kebun Gambut', kategori: 'Perkebunan Sawit', deskripsi: 'Pintu air / sekat kanal untuk menjaga muka air tanah gambut tetap ideal sepanjang tahun.', harga: 4500000, satuan: 'mulai dari', ikon: 'tank', unggulan: false },
+    { id: 'P19', nama: 'Paket Air Bersih Mess Kebun', kategori: 'Perkebunan Sawit', deskripsi: 'Sumur/penampungan, filter air gambut & toren untuk mess karyawan atau kantor kebun.', harga: 15000000, satuan: 'mulai dari', ikon: 'home', unggulan: false }
   ]
 };
 
@@ -55,5 +62,8 @@ window.BI_GEJALA = [
   { id: 'diare', label: 'Sering sakit perut setelah minum', sebab: 'Kemungkinan kontaminasi bakteri', produk: ['P06', 'P05'], paket: 'L04' },
   { id: 'septic', label: 'Septic cepat penuh / bau di WC', sebab: 'Septic tidak kedap / tanah jenuh air', produk: ['P08', 'P09'], paket: 'L03' },
   { id: 'kering', label: 'Air habis saat kemarau', sebab: 'Sumber air tidak stabil', produk: ['P10', 'P11'], paket: 'L03' },
+  { id: 'sawit-banjir', label: 'Kebun sawit sering tergenang', sebab: 'Drainase & tata air kebun belum optimal', produk: ['P18'], paket: 'L07' },
+  { id: 'sawit-kering', label: 'Bibit/tanaman sawit layu saat kemarau', sebab: 'Muka air tanah turun / penyiraman kurang', produk: ['P17', 'P18'], paket: 'L07' },
+  { id: 'sawit-semprot', label: 'Semprot herbisida/pupuk kurang efektif', sebab: 'Air semprot keruh, sadah, atau pH tidak sesuai', produk: ['P04', 'P16'], paket: 'L06' },
   { id: 'lemah', label: 'Aliran air lemah', sebab: 'Tekanan kurang / pipa tersumbat', produk: ['P12'], paket: 'L01' }
 ];
