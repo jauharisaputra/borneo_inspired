@@ -68,7 +68,9 @@ function setup() {
     ['L02', 'Konsultasi Mendalam Online', 150000, 'per sesi', '60 menit', 'Video call 1 jam;Analisis foto, video & hasil uji air;Rekomendasi tertulis (PDF);Estimasi biaya (RAB) sederhana;Gratis tanya-jawab 7 hari', 'Online', 'YA', 'YA'],
     ['L03', 'Survei & Analisis Lokasi', 350000, 'per kunjungan', '2–3 jam', 'Kunjungan ke lokasi;Uji TDS, pH & zat besi di tempat;Desain sistem & RAB lengkap;Biaya dipotong dari instalasi jika lanjut;Transport luar kota menyesuaikan', 'Kunjungan', 'TIDAK', 'YA'],
     ['L04', 'Uji Lab Kualitas Air', 450000, 'per sampel', '5–10 hari kerja', 'Pengambilan & pengiriman sampel;Uji parameter fisika-kimia di lab mitra;Penjelasan hasil uji;Rekomendasi pengolahan', 'Kunjungan', 'TIDAK', 'YA'],
-    ['L05', 'Konsultan Proyek', 1500000, 'mulai per proyek', 'Sesuai proyek', 'Depot air minum, sekolah, perumahan, desa;Perencanaan IPA / sanitasi komunal;Gambar kerja & RAB;Pendampingan sampai serah terima', 'Kunjungan', 'TIDAK', 'YA']
+    ['L05', 'Konsultan Proyek', 1500000, 'mulai per proyek', 'Sesuai proyek', 'Depot air minum, sekolah, perumahan, desa;Perencanaan IPA / sanitasi komunal;Gambar kerja & RAB;Pendampingan sampai serah terima', 'Kunjungan', 'TIDAK', 'YA'],
+    ['L06', 'Konsultasi Kebun Sawit Online', 250000, 'per sesi', '90 menit', 'Video call dengan pemilik/manajer kebun;Analisis peta, foto & data curah hujan;Rekomendasi tata air & kualitas air semprot;Laporan tertulis (PDF)', 'Online', 'TIDAK', 'YA'],
+    ['L07', 'Survei Tata Air Kebun Sawit', 1250000, 'mulai per kunjungan', '1 hari', 'Survei kanal, pintu air & muka air tanah;Uji pH & kualitas air di lokasi;Desain tata air & RAB;Untuk kebun mandiri, plasma & perusahaan;Transport luar kota menyesuaikan', 'Kunjungan', 'TIDAK', 'YA']
   ]);
 
   seedIfEmpty_(SH.PRODUK, [
@@ -87,7 +89,10 @@ function setup() {
     ['P13', 'Media Karbon Aktif 25 kg', 'Media & Suku Cadang', 'Menghilangkan bau, warna & rasa. Untuk isi ulang tabung filter.', 450000, 'karung', 'box', 'TIDAK', 'YA'],
     ['P14', 'Media Manganese Greensand 25 kg', 'Media & Suku Cadang', 'Media penghilang zat besi (Fe) & mangan (Mn).', 1100000, 'karung', 'box', 'TIDAK', 'YA'],
     ['P15', 'Pasir Silika 25 kg', 'Media & Suku Cadang', 'Media penyaring kotoran & lumpur.', 75000, 'karung', 'box', 'TIDAK', 'YA'],
-    ['P16', 'Alat Uji TDS & pH Digital', 'Media & Suku Cadang', 'Cek sendiri kualitas air sebelum & sesudah filter.', 185000, 'set', 'meter', 'TIDAK', 'YA']
+    ['P16', 'Alat Uji TDS & pH Digital', 'Media & Suku Cadang', 'Cek sendiri kualitas air sebelum & sesudah filter.', 185000, 'set', 'meter', 'TIDAK', 'YA'],
+    ['P17', 'Paket Penyiraman Bibitan Sawit', 'Perkebunan Sawit', 'Pompa, pipa utama & sprinkler/irigasi tetes untuk pembibitan sawit (main nursery).', 6500000, 'mulai dari', 'palm', 'YA', 'YA'],
+    ['P18', 'Pintu Air Kanal Kebun Gambut', 'Perkebunan Sawit', 'Pintu air / sekat kanal untuk menjaga muka air tanah gambut tetap ideal sepanjang tahun.', 4500000, 'mulai dari', 'tank', 'TIDAK', 'YA'],
+    ['P19', 'Paket Air Bersih Mess Kebun', 'Perkebunan Sawit', 'Sumur/penampungan, filter air gambut & toren untuk mess karyawan atau kantor kebun.', 15000000, 'mulai dari', 'home', 'TIDAK', 'YA']
   ]);
 
   // format kolom harga
