@@ -7,7 +7,7 @@
  * WHATSAPP: nomor cadangan bila data Pengaturan belum termuat.
  */
 window.BI_CONFIG = {
-  API_URL: '',
+  API_URL: 'https://script.google.com/macros/s/AKfycbxdDSUkpwC85QQPsOMjnIPqrjkEctqs3JjWwbMni7L8dAubsVd_mKugVoYQDROtglx_Nw/exec',
   WHATSAPP: '6281234567890',
   NAMA_USAHA: 'Borneo Inspired',
   PEMILIK: 'Ferdy'
