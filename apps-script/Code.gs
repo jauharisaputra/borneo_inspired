@@ -12,6 +12,11 @@
  */
 
 const TZ = 'Asia/Jakarta';
+// ID Google Sheet database (dipakai bila script tidak menempel langsung di sheet)
+const SHEET_ID = '1OUj2e043HIDMvhJ6_Cyrv1I9jF1n9zovUrTL2twTwiU';
+function ss_() {
+  return SpreadsheetApp.getActiveSpreadsheet() || SpreadsheetApp.openById(SHEET_ID);
+}
 const SH = {
   PRODUK: 'Produk',
   LAYANAN: 'Layanan',
@@ -34,7 +39,7 @@ const HEADERS = {
  *  SETUP — jalankan sekali dari editor Apps Script
  * ========================================================= */
 function setup() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = ss_();
   Object.keys(HEADERS).forEach(function (name) {
     let sh = ss.getSheetByName(name);
     if (!sh) sh = ss.insertSheet(name);
@@ -98,7 +103,7 @@ function setup() {
 }
 
 function seedIfEmpty_(name, rows) {
-  const sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(name);
+  const sh = ss_().getSheetByName(name);
   if (sh.getLastRow() <= 1 && rows.length) {
     sh.getRange(2, 1, rows.length, rows[0].length).setValues(rows);
   }
@@ -156,7 +161,7 @@ function json_(obj) {
  *  DATA HELPERS
  * ========================================================= */
 function rows_(name) {
-  const sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(name);
+  const sh = ss_().getSheetByName(name);
   if (!sh || sh.getLastRow() < 2) return [];
   const values = sh.getDataRange().getValues();
   const head = values.shift();
@@ -252,7 +257,7 @@ function simpanBooking_(d) {
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
-    SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SH.KONSULTASI).appendRow(row);
+    ss_().getSheetByName(SH.KONSULTASI).appendRow(row);
   } finally {
     lock.releaseLock();
   }
@@ -298,7 +303,7 @@ function simpanPesanan_(d) {
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
-    SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SH.PESANAN).appendRow(row);
+    ss_().getSheetByName(SH.PESANAN).appendRow(row);
   } finally {
     lock.releaseLock();
   }
@@ -353,7 +358,7 @@ function adminList_(key) {
 function adminUpdate_(b) {
   checkKey_(b.key);
   const name = b.jenis === 'pesanan' ? SH.PESANAN : SH.KONSULTASI;
-  const sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(name);
+  const sh = ss_().getSheetByName(name);
   const data = sh.getDataRange().getValues();
   const head = data[0];
   for (let i = 1; i < data.length; i++) {
